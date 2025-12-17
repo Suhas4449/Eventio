@@ -1,0 +1,40 @@
+.auth-form {
+  display: grid;
+  gap: 12px;
+}
+
+.auth-form h3 {
+  margin: 4px 0 0;
+}
+
+.input-stack {
+  display: grid;
+  gap: 12px;
+}
+
+.input-control {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.input-control input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d9e1ee;
+  font-size: 14px;
+}
+
+.switcher {
+  margin: 0;
+  color: #4b5b73;
+}
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #2e7cc5;
+  cursor: pointer;
+  font-weight: 700;
+}
